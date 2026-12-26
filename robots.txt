@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-SITE-URL/sitemap.xml
+Sitemap: https://katkarsarala15-tech.github.io/world-recipe-atlas/sitemap.xml
